@@ -1,4 +1,4 @@
-# Welcome to the NumberGuesser wiki!
+# Number Guesser
 
 This wiki will provide all of the pieces necessary to build the number guessing game.
 
