@@ -50,3 +50,14 @@ How to make a new guess?
         upperLimit = guess
         guess = int(math.floor((lowerLimit + guess) / 2))
 ```
+
+Get a new response from the user
+```python
+    response = input("Is your number greater than (1), less than (-1) or equal to (0) " + str(guess) + "?\n")
+```
+
+Print out the result of the game. How many guesses the computer took and what your number was
+```python
+print "Hurrah! Your number was " + str(guess)
+print "It took me " + str(totalGuesses) + " tries"
+```
