@@ -38,7 +38,7 @@ While the response isn't 0, meaning the computer guessed correctly, keep guessin
 ```python
 while response != 0:
     print "Ok, let me try again!"
-```python
+```
 
 How to make a new guess?
 ```python
