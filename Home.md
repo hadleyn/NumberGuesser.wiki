@@ -2,5 +2,7 @@
 
 This wiki will provide all of the pieces necessary to build the number guessing game.
 
-`import sys
-import math`
+```python
+import sys
+import math
+```
