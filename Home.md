@@ -33,3 +33,20 @@ Ask for input from the user about their number
 ```python
 response = input("Is your number greater than (1), less than (-1) or equal to (0) " + str(guess) + "?\n")
 ```
+
+While the response isn't 0, meaning the computer guessed correctly, keep guessing
+```python
+while response != 0:
+    print "Ok, let me try again!"
+```python
+
+How to make a new guess?
+```python
+    totalGuesses = totalGuesses + 1
+    if response == 1:
+        lowerLimit = guess
+        guess = int(math.floor((upperLimit + guess) / 2))
+    elif response == -1:
+        upperLimit = guess
+        guess = int(math.floor((lowerLimit + guess) / 2))
+```
