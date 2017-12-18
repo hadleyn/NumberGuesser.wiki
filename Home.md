@@ -24,9 +24,9 @@ magicGuesses = int(math.ceil(math.log((upperLimit - lowerLimit), 2)))
 
 Print out information about the game
 ```python
-print "Magic Number Guesser!"
-print "I will always guess your number in " + str(magicGuesses) + " or fewer tries!\n\n"
-print "Think of a number between " + str(lowerLimit) + " and " + str(upperLimit)
+print ("Magic Number Guesser!")
+print ("I will always guess your number in " + str(magicGuesses) + " or fewer tries!\n\n")
+print ("Think of a number between " + str(lowerLimit) + " and " + str(upperLimit))
 ```
 
 Ask for input from the user about their number
@@ -37,7 +37,7 @@ response = input("Is your number greater than (1), less than (-1) or equal to (0
 While the response isn't 0, meaning the computer guessed correctly, keep guessing
 ```python
 while response != 0:
-    print "Ok, let me try again!"
+    print ("Ok, let me try again!")
 ```
 
 How to make a new guess?
@@ -58,6 +58,6 @@ Get a new response from the user
 
 Print out the result of the game. How many guesses the computer took and what your number was
 ```python
-print "Hurrah! Your number was " + str(guess)
-print "It took me " + str(totalGuesses) + " tries"
+print ("Hurrah! Your number was " + str(guess))
+print ("It took me " + str(totalGuesses) + " tries")
 ```
