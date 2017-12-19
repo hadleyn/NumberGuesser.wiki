@@ -42,7 +42,6 @@ while response != 0:
 
 How to make a new guess?
 ```python
-    print ("Ok, let me try again!")
     if response == 1:
         lowerLimit = guess
         guess = int(math.floor((upperLimit + guess) / 2))
