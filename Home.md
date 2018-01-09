@@ -36,7 +36,7 @@ response = input("Is your number greater than (1), less than (-1) or equal to (0
 
 While the response isn't 0, meaning the computer guessed correctly, keep guessing
 ```python
-while response != 0:
+while response != "0":
     print ("Ok, let me try again!")
 ```
 
