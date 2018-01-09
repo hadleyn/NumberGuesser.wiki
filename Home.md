@@ -42,11 +42,11 @@ while response != 0:
 
 How to make a new guess?
 ```python
-    if response == 1:
+    if response == "1":
         lowerLimit = guess
         guess = int(math.floor((upperLimit + guess) / 2))
         totalGuesses = totalGuesses + 1
-    elif response == -1:
+    elif response == "-1":
         upperLimit = guess
         guess = int(math.floor((lowerLimit + guess) / 2))
         totalGuesses = totalGuesses + 1
