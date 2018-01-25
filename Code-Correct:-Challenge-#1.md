@@ -4,42 +4,42 @@ This code snippet is a dice roller. It should ask for how many dice you want to 
 import random
 
 def one():
-  print("")
+  print("One")
   print ("       ")
   print ("   #   ")
   print ("       ")
   print("")
 
 def two():
-  print("")
+  print("Two")
   print ("#      ")
   print ("       ")
   print ("      #")
   print("")
 
 def three():
-  print("")
+  print("Three")
   print ("#      ")
   print ("   #   ")
   print ("      #")
   print("")
 
 def four():
-  print("")
+  print("Four")
   print ("#     #")
   print ("       ")
   print ("#     #")
   print("")
 
 def five():
-  print("")
+  print("Five")
   print ("#     #")
   print ("   #   ")
   print ("#     #")
   print("")
 
 def six():
-  print("")
+  print("Six")
   print ("#     #")
   print ("#     #")
   print ("#     #")
