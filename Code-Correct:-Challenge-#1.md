@@ -45,7 +45,7 @@ def six():
   print ("#     #")
   print("")
 
-print ("Dice Roller")
+print Dice Roller
 
 dice = How Many Dice?
 
@@ -60,7 +60,7 @@ for i in range(int(dice)):
   elif number == 4:
     four()
   elif number == 5:
-    five()
+    5()
   elif number == 6:
     six()
 ```
