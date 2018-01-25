@@ -1,4 +1,4 @@
-This code snippet is a dice roller. It should ask for how many dice you want to roll and then roll that number of dice and print them out on the screen.
+This code snippet is a dice roller. It should ask for how many dice you want to roll and then roll that number of dice and print them out on the screen. The snippet has errors. Fix the errors so it works correctly!
 
 ```python
 import random
@@ -47,13 +47,13 @@ def six():
 
 print ("Dice Roller")
 
-dice = input ("How Many Dice?")
+dice = How Many Dice?
 
 for i in range(int(dice)):
   number = random.randint(1,6)
-  if number == 1:
+  if number = 1:
     one()
-  elif number == 2:
+  elif number == two:
     two()
   elif number == 3:
     three()
