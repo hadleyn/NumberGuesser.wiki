@@ -51,16 +51,16 @@ dice = How Many Dice?
 
 for i in range(int(dice)):
   number = random.randint(1,6)
-  if number = 1:
-    one()
-  elif number == two:
-    two()
-  elif number == 3:
-    three()
-  elif number == 4:
-    four()
-  elif number == 5:
-    5()
-  elif number == 6:
-    six()
+if number = 1:
+  one()
+elif number == two:
+  two()
+elif number == 3:
+  three()
+elif number == 4:
+  four()
+elif number == 5:
+  5()
+elif number == 6:
+  six()
 ```
