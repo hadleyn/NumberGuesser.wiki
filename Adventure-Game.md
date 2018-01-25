@@ -1,4 +1,4 @@
-```python```
+```python
 print ("Adventure Game!")
 
 direction = input("Welcome to the adventure game. Which way would you like to go? ")
