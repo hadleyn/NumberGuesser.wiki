@@ -53,7 +53,7 @@ for i in range(int(dice)):
   number = random.randint(1,6)
 if number = 1:
   one()
-elif number == two:
+elif number == 7:
   two()
 elif number == 3:
   three()
