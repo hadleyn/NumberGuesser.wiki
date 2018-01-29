@@ -26,3 +26,10 @@ Enter the second number:  6
 Adding Result: 11.0
 Subtracting Result: -1.0
 ```
+```
+Function Tester
+Enter the first number:  7
+Enter the second number:  4
+Adding Result: 11.0
+Subtracting Result: 3.0
+```
