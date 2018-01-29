@@ -17,3 +17,12 @@ print ("Adding Result: " + str(addingResult))
 subtractingResult = subtractingFunction(firstNumber, secondNumber)
 print ("Subtracting Result: " + str(subtractingResult))
 ```
+
+Example Runs
+```
+Function Tester
+Enter the first number:  5
+Enter the second number:  6
+Adding Result: 11.0
+Subtracting Result: -1.0
+```
