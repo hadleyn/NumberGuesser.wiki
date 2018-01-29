@@ -1,3 +1,7 @@
+The Change Maker 9000 takes a dollar amount as input and then outputs the most efficient way to make change using half dollars, quarters, dimes, nickels and pennies.
+
+Your challenge is to fill in the part that calculates how many half dollars are needed. Use the other calculations for quarters, dimes, nickels and pennies to give you a hint!
+
 ```python
 print ("Change Maker 9000")
 
