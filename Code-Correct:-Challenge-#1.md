@@ -64,3 +64,36 @@ elif number == 5:
 elif number == 6:
   six()
 ```
+
+Example Runs
+```
+Dice Roller
+How Many Dice? 3
+Six
+#     #
+#     #
+#     #
+
+Three
+#      
+       
+      #
+
+Four
+#     #
+       
+#     #
+```
+```
+Dice Roller
+How Many Dice? 2
+Four
+#     #
+       
+#     #
+
+Five
+#     #
+   #   
+#     #
+```
