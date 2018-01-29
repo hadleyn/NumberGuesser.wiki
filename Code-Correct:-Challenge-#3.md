@@ -1,3 +1,5 @@
+This code demonstrates functions. Functions are like little sub programs that do very specific things. In this case, there are two functions. One adds two numbers together and the other subtracts two numbers from each other. The subtraction function is not filled out. Fill it out so that it subtracts the two numbers. You can use the adding function as an example.
+
 ```python
 def addingFunction(parameter1, parameter2):
   result = parameter1 + parameter2
