@@ -15,7 +15,7 @@ Hint: You'll need a nested for loop. That's one for loop inside of another. The 
 Remember you can do things like:
 ```python
 for i in range(1,10):
-    for j in range(0, j):
+    for j in range(0, i):
         #do stuff
 ```
 
