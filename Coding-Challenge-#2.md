@@ -21,3 +21,6 @@ Enter a number to test:  7779
 The number is not prime!
 The factors are [3, 2593]
 ```
+
+## Extra Bonus
+Can you use the same program idea to print all of the prime numbers between 3 and 100?
